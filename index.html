@@ -6,7 +6,6 @@
     <meta name="description" content="Portfolio profesional de Agustín Noello — Marketing y Publicidad Digital.">
     <meta name="theme-color" content="#0b0b12">
     <title>Agustín Noello | Marketing y Publicidad Digital</title>
-
     <style>
         /* ==================================================
            1. VARIABLES Y ESTILOS GENERALES
@@ -22,16 +21,11 @@
             --line: #302b43;
             --max: 1120px;
         }
-
-        * {
-            box-sizing: border-box;
-        }
-
+        * {box-sizing: border-box;}
         html {
             scroll-behavior: smooth;
             scroll-padding-top: 90px;
-        }
-
+            }
         body {
             margin: 0;
             background:
@@ -40,22 +34,18 @@
             color: var(--text);
             font-family: Inter, ui-sans-serif, system-ui, Arial, sans-serif;
             line-height: 1.6;
-        }
-
+            }
         a {
             color: inherit;
             text-decoration: none;
-        }
-
+            }
         button {
             font: inherit;
-        }
-
+            }
         .wrap {
             width: min(var(--max), calc(100% - 40px));
             margin-inline: auto;
-        }
-
+            }
         /* ==================================================
            2. NAVEGACIÓN Y SELECTOR DE IDIOMA
         ================================================== */
@@ -67,7 +57,6 @@
             backdrop-filter: blur(16px);
             border-bottom: 1px solid var(--line);
         }
-
         nav {
             min-height: 72px;
             display: flex;
@@ -75,18 +64,15 @@
             justify-content: space-between;
             gap: 16px;
         }
-
         .logo {
             flex-shrink: 0;
             font-size: 1.35rem;
             font-weight: 900;
             letter-spacing: -1px;
         }
-
         .logo span {
             color: var(--purple);
         }
-
         .links {
             display: flex;
             align-items: center;
@@ -94,15 +80,12 @@
             color: var(--muted);
             font-size: .92rem;
         }
-
         .links a {
             transition: color .25s ease;
         }
-
         .links a:hover {
             color: #fff;
         }
-
         .language-switch {
             display: flex;
             align-items: center;
@@ -111,7 +94,6 @@
             margin-left: 8px;
             font-size: .9rem;
         }
-
         .lang-btn {
             padding: 7px 3px;
             border: 0;
@@ -124,10 +106,8 @@
 
         .lang-btn:hover,
         .lang-btn.active {
-            color: var(--purple);}
-
-        .language-switch span {
-            color: var(--line);}
+            color: var(--purple);
+            }
 
         /* ==================================================
            3. PORTADA
@@ -138,14 +118,16 @@
             grid-template-columns: 1.25fr .75fr;
             align-items: center;
             gap: 55px;
-            padding-block: 90px;}
+            padding-block: 90px;
+            }
 
         .eyebrow {
             color: #c4b5fd;
             font-size: .75rem;
             font-weight: 800;
             letter-spacing: .18em;
-            text-transform: uppercase;}
+            text-transform: uppercase;
+            }
 
         .hero h1 {
             margin: 18px 0;
@@ -153,32 +135,38 @@
             line-height: 1.02;
             letter-spacing: -.06em;
             text-shadow: 0 0 12px rgba(155, 124, 255, .15);
-            animation: flotarHero 5s ease-in-out infinite;}
+            animation: flotarHero 5s ease-in-out infinite;
+            }
 
         .hero h1 em {
             display: inline-block;
             color: var(--purple);
-            font-style: normal;}
+            font-style: normal;
+            }
 
         .hero-line {
             display: inline-block;
-            animation: entradaTitulo 1.2s ease-out .2s both;}
+            animation: entradaTitulo 1.2s ease-out .2s both;
+            }
 
         .hero-highlight {
             animation:
                 entradaTitulo 1.2s ease-out .8s both,
-                brilloEstrategias 6s ease-in-out 2s infinite;}
+                brilloEstrategias 6s ease-in-out 2s infinite;
+                }
 
         .lead {
             max-width: 650px;
             color: var(--muted);
-            font-size: 1.15rem;}
+            font-size: 1.15rem;
+            }
 
         .actions {
             display: flex;
             flex-wrap: wrap;
             gap: 14px;
-            margin-top: 30px;}
+            margin-top: 30px;
+            }
 
         /* ==================================================
            4. BOTONES
@@ -191,37 +179,72 @@
             border: 1px solid var(--line);
             border-radius: 999px;
             font-weight: 750;
-            transition: transform .3s ease, filter .3s ease, background .3s ease;}
+            transition: transform .3s ease, filter .3s ease, background .3s ease;
+            }
 
         .btn:hover {
-            transform: translateY(-2px);}
+            transform: translateY(-2px);
+            }
 
         .btn.primary {
             border: 0;
             background: linear-gradient(110deg, var(--purple), var(--pink));
-            color: #130f20;}
+            color: #130f20;
+            }
 
         .btn.primary:hover {
-            filter: brightness(1.15);}
+            filter: brightness(1.15);
+            }
 
         .btn.secondary:hover {
-            border-color: var(--purple);}
+            border-color: var(--purple);
+            }
 
         .btn.whatsapp {
             border: 0;
             background: #25d366;
-            color: #fff;}
+            color: #fff;
+            }
 
         .btn.whatsapp:hover {
-            background: #1ebe5d;}
+            background: #1ebe5d;
+            }
 
-        .btn.linkedln {
+        .btn.linkedin {
             border: 0;
             background: #1d59e4;
-            color: #fff;}
+            color: #fff;
+            }
 
-        .btn.linkedln:hover {
-            background: #1e6bbe;}
+        .btn.linkedin:hover {
+            background: #1e6bbe;
+            }
+        .btn-instagram {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 25px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #8b5cf6, #d946ef);
+            color: #fff;
+            font-weight: 700;
+            animation: instagramGlow 2s ease-in-out infinite;
+            transition: transform .3s ease;
+        }
+
+        .btn-instagram:hover { transform: scale(1.05); }
+        .btn-instagram:active { transform: scale(.95); }
+        .btn-instagram svg { flex-shrink: 0; }
+
+        @keyframes instagramGlow {
+            0%, 100% { box-shadow: 0 0 5px rgba(217, 70, 239, .3); }
+            50% { box-shadow: 0 0 20px rgba(217, 70, 239, .8); }
+        }
+
+        .btn-outline:hover { border-color: var(--purple); }
+        .project-link:hover { border-color: var(--purple); }
+        :focus-visible { outline: 2px solid var(--pink); outline-offset: 4px; }
 
         /* ==================================================
            5. FOTO PRINCIPAL Y GALERÍA
@@ -230,7 +253,8 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 15px;}
+            gap: 15px;
+            }
 
         .photo {
             width: min(330px, 75vw);
@@ -239,23 +263,27 @@
             border: 1px solid #7661a8;
             border-radius: 34px;
             box-shadow: 0 25px 90px #8b5cf633;
-            cursor: pointer;}
+            cursor: pointer;
+            }
 
         .photo img {
             display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: center 22%;}
+            object-position: center 22%;
+            }
 
         .photo img.animar {
-            animation: aparecerFoto .45s ease forwards;}
+            animation: aparecerFoto .45s ease forwards;
+            }
 
         .photo-gallery {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 10px;}
+            gap: 10px;
+            }
 
         .thumbnail {
             width: 65px;
@@ -273,6 +301,19 @@
         .thumbnail:nth-child(2) { animation-delay: .3s; }
         .thumbnail:nth-child(3) { animation-delay: .45s; }
         .thumbnail:nth-child(4) { animation-delay: .6s; }
+
+        .thumbnail {
+            padding: 0;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .thumbnail img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
 
         .thumbnail:hover,
         .thumbnail:focus-visible {
@@ -1093,6 +1134,19 @@
                 transition-duration: .01ms !important;
             }
         }
+        /* Ajustes finales: contacto, navegación y accesibilidad */
+        .contact > .btn-instagram { margin-top: 8px; }
+        .project-link-icon { flex-shrink: 0; }
+        @media (max-width: 760px) {
+            html { scroll-padding-top: 120px; }
+            .links { flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+            .links a { font-size: .85rem; }
+            .contact-actions { align-items: stretch; }
+        }
+        @media (max-width: 470px) {
+            .contact-actions .btn { width: 100%; }
+            .tools-grid { gap: 12px; }
+        }
     </style>
 </head>
 
@@ -1161,10 +1215,10 @@
                 </div>
 
                 <div class="photo-gallery" aria-label="Galería de fotografías">
-                    <img src="imagenes/Perfil2.jpg" class="thumbnail" alt="Foto con diploma" tabindex="0">
-                    <img src="imagenes/Perfil3.jpg" class="thumbnail" alt="Foto personal" tabindex="0">
-                    <img src="imagenes/Perfil4.jpg" class="thumbnail" alt="Otra fotografía" tabindex="0">
-                    <img src="imagenes/Perfil5.jpg" class="thumbnail" alt="Otra fotografía" tabindex="0">
+                    <button type="button" class="thumbnail" aria-label="Foto con diploma"><img src="imagenes/Perfil2.jpg" alt="Foto con diploma"></button>
+                    <button type="button" class="thumbnail" aria-label="Foto personal"><img src="imagenes/Perfil3.jpg" alt="Foto personal"></button>
+                    <button type="button" class="thumbnail" aria-label="Otra fotografía"><img src="imagenes/Perfil4.jpg" alt="Otra fotografía"></button>
+                    <button type="button" class="thumbnail" aria-label="Otra fotografía"><img src="imagenes/Perfil5.jpg" alt="Otra fotografía"></button>
                 </div>
             </div>
         </div>
@@ -1231,7 +1285,7 @@
 
                         <div class="project-link-wrap">
                             <a
-                                class="btn secondary project-link"
+                                class="project-link"
                                 href="https://www.instagram.com/drcelular.arg/"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -1406,8 +1460,7 @@
                 <h2 class="section-title">Áreas de trabajo</h2>
 
                 <p class="intro">
-                    Conocimientos y áreas que podemos detallar según tu nivel
-                    y experiencia real.
+                    Conocimientos y áreas de trabajo que desarrollo a través de mi formación y experiencia.
                 </p>
 
                 <div class="skills">
@@ -1446,7 +1499,23 @@
                         <a href="mailto:agunoello@gmail.com">agunoello@gmail.com</a><br>
                         <a href="tel:+5493385550292">+54 9 3385 550292</a>
                     </p>
+                    <a href="https://www.instagram.com/agu.marketero/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-instagram">
 
+                           <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
+                                width="22" height="22"
+                                viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2">
+                              <rect x="2" y="2" width="20" height="20" rx="5"/>
+                              <circle cx="12" cy="12" r="4"/>
+                              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                           </svg>
+                       
+                           @agu.marketero
+                    </a>
                     <div class="contact-actions">
                         <a
                             class="btn primary"
@@ -1463,7 +1532,7 @@
                         >Hablemos por WhatsApp ↗</a>
 
                         <a
-                            class="btn linkedln"
+                            class="btn linkedin"
                             href="https://www.linkedin.com/in/agustín-noello-964718236"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -1518,20 +1587,14 @@
         thumbnails.forEach((thumbnail) => {
             if (tieneCursor) {
                 thumbnail.addEventListener("mouseenter", () => {
-                    changePhoto(thumbnail);
+                    changePhoto(thumbnail.querySelector("img"));
                 });
             }
 
             thumbnail.addEventListener("click", () => {
-                changePhoto(thumbnail);
+                changePhoto(thumbnail.querySelector("img"));
             });
 
-            thumbnail.addEventListener("keydown", (event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                    event.preventDefault();
-                    changePhoto(thumbnail);
-                }
-            });
         });
 
         if (tieneCursor && photoWrap) {
@@ -1574,6 +1637,9 @@
            3. SISTEMA BILINGÜE ESPAÑOL / INGLÉS
         ================================================== */
         const traducciones = {
+            "Ir al inicio": "Go to home",
+            "Ver proyecto ↗": "View project ↗",
+            "Portfolio · 2026": "Portfolio · 2026",
             "Ideas que se convierten en": "Ideas that become",
             "estrategias.": "strategies.",
             "Soy Agustín Noello, Técnico Universitario en Marketing y Publicidad Digital. Me interesa conectar marcas con personas a través de la creatividad, la comunicación y la estrategia digital.":
@@ -1645,8 +1711,8 @@
 
             "03 / Capacidades": "03 / Skills",
             "Áreas de trabajo": "Areas of expertise",
-            "Conocimientos y áreas que podemos detallar según tu nivel y experiencia real.":
-                "Knowledge and areas of expertise that can be further detailed according to my actual skills and experience.",
+            "Conocimientos y áreas de trabajo que desarrollo a través de mi formación y experiencia.":
+                "Skills and areas of work developed through my education and experience.",
             "Marketing digital": "Digital marketing",
             "Estrategia de contenidos": "Content strategy",
             "Redes sociales": "Social media",
@@ -1697,7 +1763,7 @@
 
                 if (idioma === "en") {
                     const traduccion = traducciones[texto];
-                    nodo.nodeValue = inicio + (traduccion || texto) + final;
+                    nodo.nodeValue = traduccion ? inicio + traduccion + final : original;
                 } else {
                     nodo.nodeValue = original;
                 }
