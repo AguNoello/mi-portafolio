@@ -1044,22 +1044,16 @@
         /* Ajustes finales: contacto, navegación y accesibilidad */
         .instagram-container {
             display: flex;
-            justify-content: flex-start;
+            justify-content: center;
             width: 100%;
             margin-top: 8px;
-            margin-bottom: 16px;
         }
-        /* En PC, Instagram queda alineado a la izquierda y en una fila propia,
-           inmediatamente encima de los botones de contacto. */
-        .contact-actions {
-            margin-top: 0;
-        }
+        .contact > .btn-instagram { margin-top: 8px; }
         .project-link-icon { flex-shrink: 0; }
         @media (max-width: 760px) {
             html { scroll-padding-top: 120px; }
             .links { flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
             .links a { font-size: .85rem; }
-            .instagram-container { justify-content: center; }
             .contact-actions { align-items: stretch; }}
         @media (max-width: 470px) {
             .contact-actions .btn { width: 100%; }
@@ -1104,6 +1098,21 @@
             }
             .whatsapp-float svg { width: 30px; height: 30px; }
         }
+
+        /* Instagram: alineado a la izquierda en escritorio y centrado en móviles */
+        .instagram-container {
+            display: flex !important;
+            justify-content: flex-start !important;
+            align-items: center;
+            width: 100%;
+        }
+
+        @media screen and (max-width: 760px) {
+            .instagram-container {
+                justify-content: center !important;
+            }
+        }
+
 </style>
 </head>
 <body>
