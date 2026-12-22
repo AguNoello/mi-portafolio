@@ -437,38 +437,32 @@
     border-radius: 10px;
     transition: all .25s ease;
 }
-
         /* ==================================================
            8. HERRAMIENTAS DIGITALES
         ================================================== */
         .tools-section {
             padding: 80px 20px;
         }
-
         .tools-container {
             max-width: 1100px;
             margin-inline: auto;
         }
-
         .section-heading {
             margin-bottom: 40px;
             text-align: center;
         }
-
         .section-subtitle {
             color: #8b5cf6;
             font-size: 12px;
             font-weight: 700;
             letter-spacing: 2px;
         }
-
         .section-heading h2 {
             margin: 12px 0;
             font-size: 32px;
             animation: movimientoTitulo 4s ease-in-out infinite,
                        brilloTitulo 3.5s ease-in-out infinite alternate;
         }
-
         .section-heading p {
             max-width: 600px;
             margin: 0 auto;
@@ -476,13 +470,11 @@
             font-size: 15px;
             line-height: 1.6;
         }
-
         .tools-grid {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 20px;
         }
-
         .tool-card {
             min-width: 0;
             padding: 25px 20px;
@@ -492,32 +484,27 @@
             text-align: center;
             transition: transform .3s ease, box-shadow .3s ease;
         }
-
         .tool-card:hover {
             box-shadow: 0 10px 25px rgba(80, 40, 120, .10);
             transform: translateY(-5px);
         }
-
         .tool-card img {
             width: 48px;
             height: 48px;
             margin-bottom: 15px;
             object-fit: contain;
         }
-
         .tool-card h3 {
             margin: 5px 0 10px;
             color: #25212b;
             font-size: 16px;
         }
-
         .tool-card p {
             margin: 0;
             color: #777;
             font-size: 13px;
             line-height: 1.6;
         }
-
         .tool-level {
             display: inline-block;
             margin-bottom: 10px;
@@ -527,7 +514,6 @@
             color: #8052bd;
             font-size: 10px;
         }
-
         /* ==================================================
            9. HABILIDADES
         ================================================== */
@@ -537,7 +523,6 @@
             gap: 12px;
             margin-top: 25px;
         }
-
         .skill {
             padding: 12px 16px;
             border: 1px solid var(--line);
@@ -545,7 +530,6 @@
             background: var(--panel2);
             color: #e7e0ff;
         }
-
         /* ==================================================
            10. CONTACTO Y PIE DE PÁGINA
         ================================================== */
@@ -556,11 +540,9 @@
             border-radius: 26px;
             background: linear-gradient(130deg, #211a36, #11111b);
         }
-
         .contact p {
             color: var(--muted);
         }
-
         .contact-actions {
             display: flex;
             flex-wrap: wrap;
@@ -568,14 +550,12 @@
             gap: 12px;
             margin-top: 20px;
         }
-
         footer {
             padding-block: 30px;
             border-top: 1px solid var(--line);
             color: #8f899f;
             font-size: .85rem;
         }
-
         /* ==================================================
            11. ANIMACIONES
         ================================================== */
@@ -589,7 +569,6 @@
                 transform: translateY(0) scale(1);
             }
         }
-
         @keyframes aparecerFoto {
             from {
                 opacity: 0;
@@ -600,12 +579,10 @@
                 transform: scale(1) translateY(0);
             }
         }
-
         @keyframes movimientoTitulo {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-4px); }
         }
-
         @keyframes brilloTitulo {
             from {
                 text-shadow: 0 0 3px rgba(155, 124, 255, .10);
@@ -616,12 +593,10 @@
                     0 0 18px rgba(213, 140, 255, .15);
             }
         }
-
         @keyframes flotarHero {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-5px); }
         }
-
         @keyframes entradaTitulo {
             from {
                 opacity: 0;
@@ -634,12 +609,10 @@
                 filter: blur(0);
             }
         }
-
         @keyframes brilloEstrategias {
             0%, 100% { background-position: 0% center; }
             50% { background-position: 100% center; }
         }
-
         /* ==================================================
            12. TABLETS
         ================================================== */
@@ -731,7 +704,6 @@
                 display: block;
             }
         }
-
         @media (max-width: 470px) {
             .wrap {
                 width: min(100% - 30px, var(--max));
@@ -900,12 +872,7 @@
         width: calc(100% - 30px);
     }
 }
-@media (max-width: 768px) {
-    .project-link-wrap {
-        display: flex;
-        justify-content: center;
-    }
-}
+
 /* ==================================================
            14. ESCRITORIO GRANDE
         ================================================== */
@@ -1075,12 +1042,24 @@
                 transition-duration: .01ms !important;
             }}
         /* Ajustes finales: contacto, navegación y accesibilidad */
-        .contact > .btn-instagram { margin-top: 8px; }
+        .instagram-container {
+            display: flex;
+            justify-content: flex-start;
+            width: 100%;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+        /* En PC, Instagram queda alineado a la izquierda y en una fila propia,
+           inmediatamente encima de los botones de contacto. */
+        .contact-actions {
+            margin-top: 0;
+        }
         .project-link-icon { flex-shrink: 0; }
         @media (max-width: 760px) {
             html { scroll-padding-top: 120px; }
             .links { flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
             .links a { font-size: .85rem; }
+            .instagram-container { justify-content: center; }
             .contact-actions { align-items: stretch; }}
         @media (max-width: 470px) {
             .contact-actions .btn { width: 100%; }
@@ -1302,10 +1281,10 @@
                         <div class="number">PROYECTO 04 · COMERCIO</div>
                         <h3>Vestite Linda</h3>
                         <p>
-                            Desarrollo de contenido visual y piezas gráficas para
-                            un comercio de indumentaria, acompañado de un análisis
-                            estratégico del negocio y su comunicación, con el objetivo
-                            de fortalecer su presencia digital y conectar con su público.
+                            Diseño de piezas gráficas y desarrollo de contenido visual
+                            para un comercio de indumentaria, junto con un análisis
+                            estratégico del negocio y su comunicación para fortalecer
+                            su presencia digital y conectar con su público.
                         </p>
                         <div class="tags">
                             <span class="tag">Diseño gráfico</span>
@@ -1442,23 +1421,34 @@
                         <a href="mailto:agunoello@gmail.com">agunoello@gmail.com</a><br>
                         <a href="tel:+5493385550292">+54 9 3385 550292</a>
                     </p>
-                    <a href="https://www.instagram.com/agu.marketero/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn-instagram">
-
-                           <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
-                                width="22" height="22"
+                    <div class="instagram-container">
+                        <a
+                            class="btn-instagram"
+                            href="https://www.instagram.com/agu.marketero/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visitar Instagram de Agustín"
+                        >
+                            <svg
+                                aria-hidden="true"
+                                focusable="false"
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="22"
+                                height="22"
                                 viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor"
-                                stroke-width="2">
-                              <rect x="2" y="2" width="20" height="20" rx="5"/>
-                              <circle cx="12" cy="12" r="4"/>
-                              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
-                           </svg>
-                           @agu.marketero
-                    </a>
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg>
+                            @agu.marketero
+                        </a>
+                    </div>
                     <div class="contact-actions">
+                        <!-- WhatsApp aparece primero como vía de contacto principal. -->
                         <a
                             class="btn whatsapp"
                             href="https://wa.me/5493385550292?text=Hola%20Agust%C3%ADn%2C%20estuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios."
@@ -1613,8 +1603,8 @@
             "Diseño gráfico": "Graphic Design",
             "Contenido visual":"Visual Content",
             "PROYECTO 04 · COMERCIO": "PROJECT 04 · RETAIL",
-            "Desarrollo de contenido visual y piezas gráficas para un comercio de indumentaria, acompañado de un análisis estratégico del negocio y su comunicación, con el objetivo de fortalecer su presencia digital y conectar con su público.":
-                "Development of visual content and graphic assets for a clothing retailer, accompanied by a strategic analysis of the business and its communication, with the goal of strengthening its digital presence and connecting with its audience.",
+            "Diseño de piezas gráficas y desarrollo de contenido visual para un comercio de indumentaria, junto con un análisis estratégico del negocio y su comunicación para fortalecer su presencia digital y conectar con su público.":
+                "Graphic design and visual content development for a clothing retailer, combined with a strategic analysis of the business and its communication to strengthen its digital presence and connect with its audience.",
             
                 "MIS RECURSOS": "MY TOOLS",
             "Herramientas digitales": "Digital tools",
