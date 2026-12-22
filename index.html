@@ -179,46 +179,29 @@
             border: 1px solid var(--line);
             border-radius: 999px;
             font-weight: 750;
-            transition: transform .3s ease, filter .3s ease, background .3s ease;
-            }
-
+            transition: transform .3s ease, filter .3s ease, background .3s ease;}
         .btn:hover {
-            transform: translateY(-2px);
-            }
-
+            transform: translateY(-2px);}
         .btn.primary {
             border: 0;
             background: linear-gradient(110deg, var(--purple), var(--pink));
-            color: #130f20;
-            }
-
+            color: #130f20;}
         .btn.primary:hover {
-            filter: brightness(1.15);
-            }
-
+            filter: brightness(1.15);}
         .btn.secondary:hover {
-            border-color: var(--purple);
-            }
-
+            border-color: var(--purple);}
         .btn.whatsapp {
             border: 0;
             background: #25d366;
-            color: #fff;
-            }
-
+            color: #fff;}
         .btn.whatsapp:hover {
-            background: #1ebe5d;
-            }
-
+            background: #1ebe5d;}
         .btn.linkedin {
             border: 0;
             background: #1d59e4;
-            color: #fff;
-            }
-
+            color: #fff;}
         .btn.linkedin:hover {
-            background: #1e6bbe;
-            }
+            background: #1e6bbe;}
         .btn-instagram {
             display: inline-flex;
             align-items: center;
@@ -230,9 +213,7 @@
             color: #fff;
             font-weight: 700;
             animation: instagramGlow 2s ease-in-out infinite;
-            transition: transform .3s ease;
-        }
-
+            transition: transform .3s ease;}
         .btn-instagram:hover { transform: scale(1.05); }
         .btn-instagram:active { transform: scale(.95); }
         .btn-instagram svg { flex-shrink: 0; }
@@ -263,28 +244,20 @@
             border: 1px solid #7661a8;
             border-radius: 34px;
             box-shadow: 0 25px 90px #8b5cf633;
-            cursor: pointer;
-            }
-
+            cursor: pointer;}
         .photo img {
             display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: center 22%;
-            }
-
+            object-position: center 22%;}
         .photo img.animar {
-            animation: aparecerFoto .45s ease forwards;
-            }
-
+            animation: aparecerFoto .45s ease forwards;}
         .photo-gallery {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 10px;
-            }
-
+            gap: 10px;}
         .thumbnail {
             width: 65px;
             height: 65px;
@@ -294,20 +267,15 @@
             opacity: .55;
             cursor: pointer;
             animation: aparecerGaleria .7s ease backwards;
-            transition: opacity .3s ease, border-color .3s ease, transform .3s ease;
-        }
-
+            transition: opacity .3s ease, border-color .3s ease, transform .3s ease;}
         .thumbnail:nth-child(1) { animation-delay: .15s; }
         .thumbnail:nth-child(2) { animation-delay: .3s; }
         .thumbnail:nth-child(3) { animation-delay: .45s; }
         .thumbnail:nth-child(4) { animation-delay: .6s; }
-
         .thumbnail {
             padding: 0;
             overflow: hidden;
-            background: transparent;
-        }
-
+            background: transparent;}
         .thumbnail img {
             display: block;
             width: 100%;
@@ -1080,49 +1048,28 @@
             }
 
             .tool-card h3 {
-                font-size: 1.1rem;
-            }
-
+                font-size: 1.1rem;}
             .tool-card p {
-                font-size: .9rem;
-            }
-
+                font-size: .9rem;}
             .section-heading h2 {
-                font-size: 2.5rem;
-            }
-
+                font-size: 2.5rem;}
             .section-heading p {
-                font-size: 1.05rem;
-            }
-
+                font-size: 1.05rem;}
             .skills {
-                gap: 15px;
-            }
-
+                gap: 15px;}
             .skill {
                 padding: 14px 19px;
-                font-size: 1rem;
-            }
-
+                font-size: 1rem;}
             .contact {
                 padding: 45px;
-                border-radius: 30px;
-            }
-
+                border-radius: 30px;}
             .contact h3 {
-                font-size: 1.6rem;
-            }
-
+                font-size: 1.6rem;}
             .contact p {
-                font-size: 1.05rem;
-            }
-
+                font-size: 1.05rem;}
             footer {
-                font-size: .95rem;
-            }
-
+                font-size: .95rem;}
         }
-
         /* Accesibilidad: reducir animaciones si el usuario lo prefiere */
         @media (prefers-reduced-motion: reduce) {
             *,
@@ -1132,8 +1079,7 @@
                 animation-duration: .01ms !important;
                 animation-iteration-count: 1 !important;
                 transition-duration: .01ms !important;
-            }
-        }
+            }}
         /* Ajustes finales: contacto, navegación y accesibilidad */
         .contact > .btn-instagram { margin-top: 8px; }
         .project-link-icon { flex-shrink: 0; }
@@ -1141,13 +1087,10 @@
             html { scroll-padding-top: 120px; }
             .links { flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
             .links a { font-size: .85rem; }
-            .contact-actions { align-items: stretch; }
-        }
+            .contact-actions { align-items: stretch; }}
         @media (max-width: 470px) {
             .contact-actions .btn { width: 100%; }
-            .tools-grid { gap: 12px; }
-        }
-    
+            .tools-grid { gap: 12px; }}
         /* Botón flotante de WhatsApp */
         .whatsapp-float {
             position: fixed;
@@ -1190,7 +1133,6 @@
         }
 </style>
 </head>
-
 <body>
     <!-- ==================================================
          ENCABEZADO Y NAVEGACIÓN
@@ -1199,19 +1141,16 @@
         <div class="wrap">
             <nav aria-label="Navegación principal">
                 <a class="logo" href="#" aria-label="Ir al inicio">AN<span>.</span></a>
-
                 <div class="links">
                     <a href="#sobre-mi">Sobre mí</a>
                     <a href="#proyectos">Proyectos</a>
                     <a href="#habilidades">Habilidades</a>
                     <a href="#contacto">Contacto</a>
                 </div>
-
                 <div class="language-switch" aria-label="Seleccionar idioma">
                     <button class="lang-btn active" data-lang="es" aria-label="Español" aria-pressed="true">
                         <img src="https://flagcdn.com/ar.svg" alt="Español">
                     </button>
-                
                     <button class="lang-btn" data-lang="en" aria-label="English" aria-pressed="false">
                         <img src="https://flagcdn.com/gb.svg" alt="English">
                     </button>
@@ -1219,7 +1158,6 @@
             </nav>
         </div>
     </header>
-
     <main>
         <!-- ==================================================
              PORTADA
@@ -1227,34 +1165,28 @@
         <div class="wrap hero">
             <div class="hero-content">
                 <div class="eyebrow">Portfolio · 2026</div>
-
                 <h1 class="hero-title">
                     <span class="hero-line">Ideas que se convierten en</span>
                     <em class="hero-highlight">estrategias.</em>
                 </h1>
-
                 <p class="lead">
                     Soy Agustín Noello, Técnico Universitario en Marketing y Publicidad Digital.
                     Me interesa conectar marcas con personas a través de la creatividad,
                     la comunicación y la estrategia digital.
                 </p>
-
                 <div class="actions">
                     <a class="btn primary" href="#proyectos">Ver mis proyectos ↗</a>
                     <a class="btn secondary" href="#contacto">Contactarme</a>
                 </div>
             </div>
-
             <!-- FOTO PRINCIPAL Y MINIATURAS -->
             <div class="photo-wrap">
                 <div class="photo">
                     <img
                         id="mainPhoto"
                         src="imagenes/Perfil1.jpg"
-                        alt="Agustín - Marketing Digital"
-                    >
+                        alt="Agustín - Marketing Digital">
                 </div>
-
                 <div class="photo-gallery" aria-label="Galería de fotografías">
                     <button type="button" class="thumbnail" aria-label="Foto con diploma"><img src="imagenes/Perfil2.jpg" alt="Foto con diploma"></button>
                     <button type="button" class="thumbnail" aria-label="Foto personal"><img src="imagenes/Perfil3.jpg" alt="Foto personal"></button>
@@ -1263,7 +1195,6 @@
                 </div>
             </div>
         </div>
-
         <!-- ==================================================
              SOBRE MÍ
         ================================================== -->
@@ -1271,7 +1202,6 @@
             <div class="wrap">
                 <div class="section-tag">01 / Presentación</div>
                 <h2 class="section-title">Sobre mí</h2>
-
                 <p class="intro">
                     Soy Técnico Universitario en Marketing y Publicidad Digital.
                     Me formé en planificación de estrategias, comunicación de marca,
@@ -1279,14 +1209,12 @@
                     de negocio en acciones concretas, comprender al público y crear
                     mensajes que generen conexión.
                 </p>
-
                 <p class="intro">
                     Combino mi formación académica con experiencia práctica en el
                     desarrollo y la comunicación de un emprendimiento propio.
                     Busco seguir creciendo en equipos de marketing, comunicación
                     o publicidad, aportando iniciativa, creatividad y compromiso.
                 </p>
-
                     <div class="cv-buttons">
                     <a href="documentos/CV-AgustinNoello-ES.pdf" download class="btn">
                         <img src="https://flagcdn.com/ar.svg" alt="Argentina" class="flag-icon">
@@ -1299,7 +1227,6 @@
                 </div>
             </div>
         </section>
-        
         <!-- ==================================================
              PROYECTOS
         ================================================== -->
@@ -1307,23 +1234,19 @@
             <div class="wrap">
                 <div class="section-tag">02 / Trabajo seleccionado</div>
                 <h2 class="section-title">Proyectos destacados</h2>
-
                 <p class="intro">
                     Una selección de experiencias académicas y prácticas.
                     Cada caso se puede ampliar con piezas gráficas, objetivos,
                     proceso y resultados verificables.
                 </p>
-
                 <div class="grid">
                     <article class="card">
                         <div class="number">PROYECTO 01 · EMPRENDIMIENTO</div>
                         <h3>Doctor Celular</h3>
-
                         <p>
                             Desarrollo de identidad de marca y comunicación digital
                             para un servicio de reparación de dispositivos móviles.
                         </p>
-
                         <div class="project-link-wrap">
                             <a
                                 class="project-link"
@@ -1332,7 +1255,6 @@
                                 rel="noopener noreferrer"
                             >Visitar Instagram de Doctor Celular ↗</a>
                         </div>
-
                         <div class="tags">
                             <span class="tag">Branding</span>
                             <span class="tag">Social media</span>
@@ -1340,11 +1262,9 @@
                             <span class="tag">Promociones</span>
                         </div>
                     </article>
-                    
                     <article class="card">
                         <div class="number">PROYECTO 02 · ACADÉMICO</div>
                         <h3>Fundación Visión Cero Córdoba</h3>
-
                         <p>
                             Proyecto académico de marketing y comunicación enfocado
                             en el análisis de una organización y sus oportunidades
@@ -1362,13 +1282,10 @@
                             <span class="tag">Públicos</span>
                             <span class="tag">Estrategia</span>
                         </div>
-                        
                     </article>
-
                     <article class="card">
                         <div class="number">PROYECTO 03 · ACADÉMICO</div>
                         <h3>Ecocraft</h3>
-
                         <p>
                             Proyecto académico para trabajar el posicionamiento
                             de una propuesta de marca y el desarrollo de acciones
@@ -1381,17 +1298,31 @@
                             <span>Ver proyecto</span>
                             <span class="project-link-icon">↗</span>
                         </a>
-
                         <div class="tags">
                             <span class="tag">Marketing</span>
                             <span class="tag">Marca</span>
                             <span class="tag">Planificación</span>
                         </div>
                     </article>
+                    <article class="card">
+                        <div class="number">PROYECTO 04 · COMERCIO</div>
+                        <h3>Vestite Linda</h3>
+                        <p>
+                            Desarrollo de contenido visual y piezas gráficas para
+                            un comercio de indumentaria, acompañado de un análisis
+                            estratégico del negocio y su comunicación, con el objetivo
+                            de fortalecer su presencia digital y conectar con su público.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Diseño gráfico</span>
+                            <span class="tag">Contenido visual</span>
+                            <span class="tag">Análisis</span>
+                            <span class="tag">Marketing digital</span>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
-
         <!-- ==================================================
              HERRAMIENTAS DIGITALES
         ================================================== -->
@@ -1405,93 +1336,76 @@
                         crear contenido y trabajar en el entorno digital.
                     </p>
                 </div>
-
                 <div class="tools-grid">
                     <article class="tool-card">
                         <img
                             src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg"
                             alt="Adobe Photoshop"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Adobe Photoshop</h3>
                         <p>Edición y retoque de imágenes, composición y diseño gráfico.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://images.seeklogo.com/logo-png/65/1/canva-logo-png_seeklogo-653227.png"
                             alt="Canva"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Canva</h3>
                         <p>Diseño de piezas gráficas, presentaciones y contenido digital.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/capcut-icon.png"
                             alt="CapCut"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>CapCut</h3>
                         <p>Edición de videos y creación de contenido audiovisual.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://cdn.simpleicons.org/meta/0866FF"
                             alt="Meta"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Meta Ads</h3>
                         <span class="tool-level">Nivel básico</span>
                         <p>Conocimientos iniciales de publicidad y campañas digitales.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://cdn.simpleicons.org/googleanalytics/E37400"
                             alt="Google Analytics"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Google Analytics</h3>
                         <span class="tool-level">Conocimientos iniciales</span>
                         <p>Familiarización con analítica y medición digital.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://images.icon-icons.com/1156/PNG/512/1486565573-microsoft-office_81557.png"
                             alt="Microsoft Office"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Microsoft Office</h3>
                         <p>Elaboración de documentos, presentaciones y hojas de cálculo.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://static.wikia.nocookie.net/logopedia/images/c/c1/Google_Apps_for_Work_icon.png/revision/latest?cb=20241121044151"
                             alt="Google Workspace"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Google Workspace</h3>
                         <p>Productividad, organización y trabajo colaborativo.</p>
                     </article>
-
                     <article class="tool-card">
                         <img
                             src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
                             alt="Visual Studio Code"
-                            loading="lazy"
-                        >
+                            loading="lazy">
                         <h3>Visual Studio Code</h3>
                         <p>Edición de código y desarrollo de páginas web con HTML y CSS.</p>
                     </article>
                 </div>
             </div>
         </section>
-
         <!-- ==================================================
              HABILIDADES
         ================================================== -->
@@ -1499,11 +1413,9 @@
             <div class="wrap">
                 <div class="section-tag">03 / Capacidades</div>
                 <h2 class="section-title">Áreas de trabajo</h2>
-
                 <p class="intro">
                     Conocimientos y áreas de trabajo que desarrollo a través de mi formación y experiencia.
                 </p>
-
                 <div class="skills">
                     <span class="skill">Marketing digital</span>
                     <span class="skill">Estrategia de contenidos</span>
@@ -1517,7 +1429,6 @@
                 </div>
             </div>
         </section>
-
         <!-- ==================================================
              CONTACTO
         ================================================== -->
@@ -1525,15 +1436,12 @@
             <div class="wrap">
                 <div class="section-tag">04 / Próximo paso</div>
                 <h2 class="section-title">Hablemos de proyectos.</h2>
-
                 <div class="contact">
                     <h3>¿Buscás sumar creatividad y estrategia a tu equipo?</h3>
-
                     <p>
                         Estoy abierto a oportunidades laborales y proyectos
                         vinculados al marketing, la comunicación y la publicidad digital.
                     </p>
-
                     <p>
                         <strong>Fabián Agustín Noello Celi</strong><br>
                         Rosario, Santa Fe, Argentina<br>
@@ -1554,7 +1462,6 @@
                               <circle cx="12" cy="12" r="4"/>
                               <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
                            </svg>
-                       
                            @agu.marketero
                     </a>
                     <div class="contact-actions">
@@ -1564,14 +1471,12 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >Enviar un correo ↗</a>
-
                         <a
                             class="btn whatsapp"
                             href="https://wa.me/5493385550292?text=Hola%20Agust%C3%ADn%2C%20estuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios."
                             target="_blank"
                             rel="noopener noreferrer"
                         >Hablemos por WhatsApp ↗</a>
-
                         <a
                             class="btn linkedin"
                             href="https://www.linkedin.com/in/agustín-noello-964718236"
@@ -1583,7 +1488,6 @@
             </div>
         </section>
     </main>
-
     <!-- ==================================================
          PIE DE PÁGINA
     ================================================== -->
@@ -1592,7 +1496,6 @@
             © 2026 Fabián Agustín Noello Celi · Portfolio de Marketing y Publicidad Digital
         </div>
     </footer>
-
     <script>
         /* ==================================================
            1. GALERÍA DE FOTOGRAFÍAS
@@ -1601,7 +1504,6 @@
         const mainPhoto = document.getElementById("mainPhoto");
         const thumbnails = document.querySelectorAll(".thumbnail");
         const photoWrap = document.querySelector(".photo-wrap");
-
         function actualizarFoto(src, alt) {
             if (!mainPhoto) return;
 
@@ -1612,47 +1514,37 @@
             mainPhoto.alt = alt;
             mainPhoto.classList.add("animar");
         }
-
         function changePhoto(element) {
             actualizarFoto(element.src, element.alt);
         }
-
         function restorePhoto() {
             actualizarFoto(fotoPrincipal, "Agustín - Marketing Digital");
         }
-
         const tieneCursor = window.matchMedia(
             "(hover: hover) and (pointer: fine)"
         ).matches;
-
         thumbnails.forEach((thumbnail) => {
             if (tieneCursor) {
                 thumbnail.addEventListener("mouseenter", () => {
                     changePhoto(thumbnail.querySelector("img"));
                 });
             }
-
             thumbnail.addEventListener("click", () => {
                 changePhoto(thumbnail.querySelector("img"));
             });
-
         });
-
         if (tieneCursor && photoWrap) {
             photoWrap.addEventListener("mouseleave", restorePhoto);
         }
-
         if (mainPhoto) {
             mainPhoto.addEventListener("click", restorePhoto);
         }
-
         /* ==================================================
            2. ANIMACIÓN DE TÍTULOS AL HACER SCROLL
         ================================================== */
         const titulos = document.querySelectorAll(
             ".section-title, .section-heading h2"
         );
-
         if ("IntersectionObserver" in window) {
             const observador = new IntersectionObserver((entradas) => {
                 entradas.forEach((entrada) => {
@@ -1665,7 +1557,6 @@
             }, {
                 threshold: 0.2
             });
-
             titulos.forEach((titulo) => {
                 titulo.classList.add("titulo-animado");
                 observador.observe(titulo);
@@ -1673,7 +1564,6 @@
         } else {
             titulos.forEach((titulo) => titulo.classList.add("visible"));
         }
-
         /* ==================================================
            3. SISTEMA BILINGÜE ESPAÑOL / INGLÉS
         ================================================== */
@@ -1726,8 +1616,13 @@
             "Planificación": "Planning",
             "Ver proyecto": "View project",
             "Descargar CV": "Download CV",
-
-            "MIS RECURSOS": "MY TOOLS",
+            "Diseño gráfico": "Graphic Design",
+            "Contenido visual":"Visual Content",
+            "PROYECTO 04 · COMERCIO": "PROJECT 04 · RETAIL",
+            "Desarrollo de contenido visual y piezas gráficas para un comercio de indumentaria, acompañado de un análisis estratégico del negocio y su comunicación, con el objetivo de fortalecer su presencia digital y conectar con su público.":
+                "Development of visual content and graphic assets for a clothing retailer, accompanied by a strategic analysis of the business and its communication, with the goal of strengthening its digital presence and connecting with its audience.",
+            
+                "MIS RECURSOS": "MY TOOLS",
             "Herramientas digitales": "Digital tools",
             "Herramientas que utilizo para desarrollar proyectos, crear contenido y trabajar en el entorno digital.":
                 "Tools I use to develop projects, create content and work in the digital environment.",
