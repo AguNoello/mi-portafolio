@@ -900,6 +900,12 @@
         width: calc(100% - 30px);
     }
 }
+@media (max-width: 768px) {
+    .project-link-wrap {
+        display: flex;
+        justify-content: center;
+    }
+}
 /* ==================================================
            14. ESCRITORIO GRANDE
         ================================================== */
@@ -907,31 +913,25 @@
             :root {
                 --max: 1320px;
             }
-
             .wrap {
                 width: min(var(--max), calc(100% - 80px));
             }
-
             nav {
                 min-height: 82px;
             }
-
             nav .wrap {
                 width: calc(100% - 40px);
                 max-width: none;
             }
-
             .logo {
                 font-size: 1.55rem;
             }
-
             .links {
                 min-width: 580px;
                 justify-content: space-between;
                 gap: 0;
                 font-size: 1rem;
             }
-
             .links a {
                 position: relative;
                 flex: 1;
@@ -939,7 +939,6 @@
                 text-align: center;
                 white-space: nowrap;
             }
-
             .links a:not(:last-child)::after {
                 position: absolute;
                 top: 50%;
@@ -950,27 +949,22 @@
                 content: "";
                 transform: translateY(-50%);
             }
-
             .hero {
                 min-height: 760px;
                 grid-template-columns: 1.2fr .8fr;
                 gap: 75px;
                 padding-block: 100px;
             }
-
             .hero h1 {
                 font-size: clamp(3.5rem, 5.2vw, 6rem);
             }
-
             .eyebrow {
                 font-size: .85rem;
             }
-
             .lead {
                 max-width: 700px;
                 font-size: 1.25rem;
             }
-
             .btn {
                 padding: 15px 24px;
                 font-size: 1rem;
@@ -1466,17 +1460,17 @@
                     </a>
                     <div class="contact-actions">
                         <a
-                            class="btn primary"
-                            href="https://mail.google.com/mail/?view=cm&fs=1&to=agunoello@gmail.com&su=Consulta%20desde%20tu%20portfolio&body=Hola%20Agust%C3%ADn%2C%0A%0AEstuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios%20de%20marketing%20digital.%0A%0AMe%20gustar%C3%ADa%20conversar%20sobre%20una%20posible%20oportunidad%20de%20trabajo%20o%20colaboraci%C3%B3n.%0A%0ASaludos."
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >Enviar un correo ↗</a>
-                        <a
                             class="btn whatsapp"
                             href="https://wa.me/5493385550292?text=Hola%20Agust%C3%ADn%2C%20estuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios."
                             target="_blank"
                             rel="noopener noreferrer"
                         >Hablemos por WhatsApp ↗</a>
+                        <a
+                            class="btn primary"
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=agunoello@gmail.com&su=Consulta%20desde%20tu%20portfolio&body=Hola%20Agust%C3%ADn%2C%0A%0AEstuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios%20de%20marketing%20digital.%0A%0AMe%20gustar%C3%ADa%20conversar%20sobre%20una%20posible%20oportunidad%20de%20trabajo%20o%20colaboraci%C3%B3n.%0A%0ASaludos."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >Enviar un correo ↗</a>
                         <a
                             class="btn linkedin"
                             href="https://www.linkedin.com/in/agustín-noello-964718236"
